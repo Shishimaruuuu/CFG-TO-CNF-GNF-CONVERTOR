@@ -56,7 +56,7 @@ This project is useful for:
 
 ## Author
 
-Aryan K Singla
+Isha
 
 ---
 
